@@ -9,9 +9,8 @@ The project demonstrates clean architecture, real-time updates, test-driven deve
 	•	Frontend: https://ordermanagementclient.vercel.app
 	•	Backend API: https://ordermanagmentserver.onrender.com
 
--> Frontend GithubRepo
-    • https://github.com/SaurabhSawade/Ordermanagementclient.git
-
+-> Backend GithubRepo
+    • https://github.com/SaurabhSawade/OrdermanagmentServer.git
 📽️ Loom Walkthrough (12–15 mins):
 👉 Link to Loom video here
    
@@ -115,3 +114,4 @@ Frontend
 	•	Hosted on Vercel / Netlify
 	•	Optimized Vite build
 	•	Environment-based API URLs
+
