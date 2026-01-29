@@ -10,7 +10,7 @@ export const SocketProvider = ({ children }) => {
   const [orderUpdates, setOrderUpdates] = useState({});
 
   useEffect(() => {
-    const newSocket = io('http://localhost:8000', {
+    const newSocket = io('https://ordermanagmentserver.onrender.com', {
       reconnection: true,
       reconnectionDelay: 1000,
       reconnectionDelayMax: 5000,

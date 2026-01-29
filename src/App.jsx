@@ -5,7 +5,7 @@ import 'react-toastify/dist/ReactToastify.css';
 
 // Components
 import Navbar from './components/Navbar';
-import Cart from './components/Cart';          // ✅ ADD THIS
+import Cart from './components/Cart';         
 import MenuPage from './pages/MenuPage';
 import CartPage from './pages/CartPage';
 import CheckoutPage from './pages/CheckoutPage';
@@ -20,7 +20,7 @@ function App() {
         <Router>
           <div className="min-h-screen bg-gray-50">
             <Navbar />
-            <Cart />   {/* ✅ GLOBAL CART MOUNT */}
+            <Cart />  
 
             <div className="container mx-auto px-4 py-8">
               <Routes>
